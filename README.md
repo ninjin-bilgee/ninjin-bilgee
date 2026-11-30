@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Turning+messy+data+into+working+ML;Hardware+tinkerer%2C+always+building" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Turning+messy+data+into+working+ML;Tinkerer%2C+always+building" />
 </p>
 
 ## `About Me`
